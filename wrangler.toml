@@ -1,0 +1,8 @@
+name = "shop-01"
+main = "src/index.ts" # 後で作るバックエンドの入り口
+compatibility_date = "2026-01-13"
+
+[[d1_databases]]
+binding = "DB" # コード内では一律 "DB" という名前で呼び出す
+database_name = "shop-01-db"
+database_id = "855a79ae-cece-4df7-88a0-4555f8a54a76"
